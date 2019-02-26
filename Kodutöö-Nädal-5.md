@@ -9,7 +9,7 @@
 ● Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi
 
 
-### User storyd
+## User storyd
 
 ***
 
