@@ -8,7 +8,8 @@
 
 ● Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi
 
-User storyd
+
+### User storyd
 Rakenduse kasutaja saab rakenduse esmasel avamisel valida sisselogimise ja uue kasutajakonto registreerimise vahel. Sisselogides saan ma juurdepääsu ülejäänud rakenduse funktsioonidele, kasutajakonto registreerimisel saan ma Kasutaja millega sisse logida.
 
 Sisselogimata kasutajana saan ma logida sisse sisestades oma konto kasutajanime ja parooli.
