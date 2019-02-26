@@ -49,10 +49,9 @@
 ## Raport iga liikme tehtud tööde kohta alates aine algusest
 
 * Nikita Popov
-  * Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
+  * Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, Spring Boot, ReactJS, HTML, CSS, JQuery)
   * Github-i keskkonna tegemine projekti ja tiimi jaoks
   * Arutasin tiimis projekti ülesehitust
-  * Uurisin Scrum ja Kanban iteratsioonide kohta
 
 * Jelena Šibalova
   * Tarkvaraga tutvumine
