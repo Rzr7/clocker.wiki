@@ -17,24 +17,31 @@
 
     * Tulemus: Saan juurdepääsu rakenduse funktsioonidele.
 
-* Potentsiaalse kasutajana(ei ole registreerinud) saan ma registreerida kasutajakonto sisestades oma e-mail ja soovitud kasutajanime ja parooli. Olles seda teinud ja "Registreeri" nupule vajutanud, salvestab süsteem selle kasutaja kui kõik vajalikud itngimused on täidetud(Hilisemas iteratsioonis) ja ma saan sisse logida rakendusse.
+* Potentsiaalse kasutajana(ei ole registreerinud) saan ma registreerida kasutajakonto sisestades oma e-mail ja soovitud kasutajanime ja parooli. Olles seda teinud ja "Registreeri" nupule vajutanud, salvestab süsteem selle kasutaja kui kõik vajalikud tingimused on täidetud(Hilisemas iteratsioonis) ja ma saan sisse logida rakendusse.
 
      * Tulemus: Kasutaja millega rakendust kasutada.
 
-* Sisseloginud kasutajana saan ma näha enda kirjutatud märkmeid.
+* Sisseloginud kasutajana saan ma näha kõik enda eelmised taimerid.
 
-    * Tulemus: Nimekiri tehtud märkmete pealkirjadest, millele vajutades saab vaadata märkme sisu.
+    * Tulemus: Nimekiri tehtud taimerite kuupäaevade/kellaaegadega (kõige uuem üleval) , millele vajutades saab anda igale taimerile nime või gruppi .
 
-* Sisseloginud kasutajana saan märkmete vaate alt teha uue märkme vajutades uus märge nupule. Siis avab uue märkme tegemise vaate, kus ma saan sisestada märkme pleakirja ja sisu ja selle salvestada.
+* Sisseloginud kasutajana saan alustada uue taimeri vajutades PLAY nupule. Siis algab uus loendur,  kus ma saan sisestada taimeri pealkirja ja gruppi ja salvestada.
 
-   * Tulemus: Uus märge.
-* Sisseloginud kasutajana saan meeldetuletuste vaate alt teha uue meeldetuletuse vajutades uus meeldetuletus nupule. Siis avab uue meedletuletuse tegemise vaate, kus ma saan sisestada meeldetuletuse teksti, ja meeldetuletamise tähtaja ja selle salvestada.
+   * Tulemus: Uus taimer.
 
-     * Tulemus: Uus meeldetuletus.
+* Sisseloginud kasutajana saan jätkata olemasolevat taimerit . Valin vajaliku taimeri ja vajutades PLAY nupule. Täpselt sama taimer on loodud, kuid selle nimi ja rühm on juba täidetud. 
 
-* Sisseloginud kasutajana saan ma näha enda tehtud meeldetuletusi.
+     * Tulemus: Loodud sama taimer.
 
-    * Tulemus: Nimekiri tehtud meeldetuletuse kuupäaevade/kellaaegadega, millele vajutades saab vaadata meeldetuletuse teksti.
+* Sisseloginud kasutajana saan peatuda taimeri, vajutades STOP nuppu. Taimer jääb ajaloosse.
+    * Tulemus: Taimer 
+
+* Sisseloginud kasutajana saab muuta lõpetatud taimeriandmeid ( algus, lõpp, pealkiri või gruppi) vajutades nuppule EDIT. 
+    * Tulemus: EDIT
+
+* Sisseloginud kasutajana võib luua kasutajagruppe ja kutsuda neile teisi kasutajaid, kõik sama grupi kasutajad näevad teiste osalejate taimerit.
+   * Tulemus: EDIT
+
 
 
 ## Taskid on Issues tabi all githubis. Saab vaadata ka Projects tabi alt.
