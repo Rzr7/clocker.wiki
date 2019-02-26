@@ -41,18 +41,18 @@
 
 ## Raport iga liikme tehtud tööde kohta alates aine algusest
 
-Nikita Popov
+* Nikita Popov
 
-Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
-Github-i keskkonna tegemine projekti ja tiimi jaoks
-Arutasin tiimis projekti ülesehitust
-Uurisin Scrum ja Kanban iteratsioonide kohta
+* Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
+* Github-i keskkonna tegemine projekti ja tiimi jaoks
+* Arutasin tiimis projekti ülesehitust
+* Uurisin Scrum ja Kanban iteratsioonide kohta
 
-Jelena Šibalova
+* Jelena Šibalova
 
-Tarkvaraga tutvumine
-User storyd registreerimise ja sisselogimise kohta, taskid
-Kasutajaliidese prototüüpi loomine
-Mõtisklenud projekti disaini ning otsinud potentsiaalseid ideid
+* Tarkvaraga tutvumine
+* User storyd registreerimise ja sisselogimise kohta, taskid
+* Kasutajaliidese prototüüpi loomine
+* Mõtisklenud projekti disaini ning otsinud potentsiaalseid ideid
 
 
