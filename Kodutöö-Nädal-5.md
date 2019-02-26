@@ -11,6 +11,8 @@
 
 ## User storyd
 
+Rakenduse nimi - CLOCKER
+
 * Rakenduse kasutaja saab rakenduse esmasel avamisel valida sisselogimise ja uue kasutajakonto registreerimise vahel. Sisselogides saan ma juurdepääsu ülejäänud rakenduse funktsioonidele, kasutajakonto registreerimisel saan ma Kasutaja millega sisse logida.
 
 * Sisselogimata kasutajana saan ma logida sisse sisestades oma konto kasutajanime ja parooli.
@@ -34,15 +36,16 @@
      * Tulemus: Loodud sama taimer.
 
 * Sisseloginud kasutajana saan peatuda taimeri, vajutades STOP nuppu. Taimer jääb ajaloosse.
-    * Tulemus: Taimer 
+    * Tulemus: Taimer peatas.
 
 * Sisseloginud kasutajana saab muuta lõpetatud taimeriandmeid ( algus, lõpp, pealkiri või gruppi) vajutades nuppule EDIT. 
-    * Tulemus: EDIT
+    * Tulemus: Taimeri andmed on vahetatud.
 
-* Sisseloginud kasutajana võib luua kasutajagruppe ja kutsuda neile teisi kasutajaid, kõik sama grupi kasutajad näevad teiste osalejate taimerit.
-   * Tulemus: EDIT
+* Sisseloginud kasutajana võib luua kasutajagruppe ja kutsuda neile teisi kasutajaid, kõik sama grupi kasutajad näevad teiste osalejate taimerit. Seda tehakse taimeri seadetes.
+   * Tulemus: Rühmale kuuluvad taimerid kuvatakse üldnimekirjas (mitte ainult taimerite omanik).
 
-
+* Sisseloginud kasutajana saab vaadata statistikat oma taimerite järgi, sorteerida neid nime / rühma / kuupäeva järgi  vajutades nupule SORT ja saada kogu kasutatud aja.
+   * Tulemus: Sorteeritud taimeri nimikiri ja kulutatud aeg.
 
 ## Taskid on Issues tabi all githubis. Saab vaadata ka Projects tabi alt.
 
