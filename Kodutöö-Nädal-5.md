@@ -11,8 +11,6 @@
 
 ## User storyd
 
-***
-
 * Rakenduse kasutaja saab rakenduse esmasel avamisel valida sisselogimise ja uue kasutajakonto registreerimise vahel. Sisselogides saan ma juurdepääsu ülejäänud rakenduse funktsioonidele, kasutajakonto registreerimisel saan ma Kasutaja millega sisse logida.
 
 * Sisselogimata kasutajana saan ma logida sisse sisestades oma konto kasutajanime ja parooli.
