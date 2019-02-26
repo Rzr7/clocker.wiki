@@ -19,7 +19,7 @@ Rakenduse nimi - CLOCKER
 
     * Tulemus: Saan juurdepääsu rakenduse funktsioonidele.
 
-* Potentsiaalse kasutajana(ei ole registreerinud) saan ma registreerida kasutajakonto sisestades oma e-mail ja soovitud kasutajanime ja parooli. Olles seda teinud ja "Registreeri" nupule vajutanud, salvestab süsteem selle kasutaja kui kõik vajalikud tingimused on täidetud(Hilisemas iteratsioonis) ja ma saan sisse logida rakendusse.
+* Potentsiaalse kasutajana(ei ole registreerinud) saan ma registreerida kasutajakonto sisestades oma e-mail ja soovitud kasutajanime ja parooli. Olles seda teinud ja "Registreeri" nupule vajutanud, salvestab süsteem selle kasutaja kui kõik vajalikud tingimused on täidetud ja ma saan sisse logida rakendusse.
 
      * Tulemus: Kasutaja millega rakendust kasutada.
 
