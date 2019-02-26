@@ -39,9 +39,8 @@
     * Tulemus: Nimekiri tehtud meeldetuletuse kuupäaevade/kellaaegadega, millele vajutades saab vaadata meeldetuletuse teksti.
 
 
-* Taskid on Issues tabi all githubis. Saab vaadata ka Projects tabi alt.
 
-* Raport iga liikme tehtud tööde kohta alates aine algusest
+
 
 Nikita Popov
 
