@@ -14,3 +14,4 @@
 ### Start doing
 * Use already working solutions.
 * Find more time.
+* Document code.
