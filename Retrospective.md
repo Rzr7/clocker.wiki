@@ -1,4 +1,4 @@
-## Retrospective
+# Retrospective
 
 ### Continue doing
 * Investigate new technologies.
