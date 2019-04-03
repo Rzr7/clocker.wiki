@@ -21,13 +21,14 @@
 
 # Mis ei ole tehtud
 
-* Taimerite grupperimine
+* Taimerite grupperimine ja jagamine teistega
 
 # Mis edasi teeme
 
-* Teeme disaini ilusamaks
 * Eemaldame ja otsime võimalikke buge
 * Kasutajasõbralikkust appile
+* Taimerite grupperimine ja jagamine teistega
+
 
 # Liikmete töö
 
