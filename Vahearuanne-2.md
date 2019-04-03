@@ -9,6 +9,11 @@
 
 * Autoriseerimise ja registreerimise turvalisus.
 
+* Isikliku konto muutmine.
+* Selle andmebaasi salvestamine
+* Andmebaasist selle saamine ja frontendis kuvamine
+
+
 * Uue taimeri alustamine
 * Selle andmebaasi salvestamine
 * Andmebaasist selle saamine ja frontendis kuvamine
