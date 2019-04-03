@@ -31,6 +31,7 @@
 # Mis ei ole tehtud
 
 * Taimerite grupperimine ja jagamine teistega
+* Taimerite üldine statistika
 
 # Mis edasi teeme
 
