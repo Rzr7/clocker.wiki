@@ -7,6 +7,8 @@
 * Kasutaja andmete andmebaasi salvestamine
 * Kasutaja autoriserimisele kasutakse Spring Security и JWT
 
+* Autoriseerimise ja registreerimise turvalisus.
+
 * Uue taimeri alustamine
 * Selle andmebaasi salvestamine
 * Andmebaasist selle saamine ja frontendis kuvamine
@@ -18,7 +20,7 @@
 * Andmebaasist selle saamine ja frontendis kuvamine
 * Tehtud taimerid saab kustutada
 
-*Autoriseerimise ja registreerimise turvalisus.
+
 
 
 # Mis ei ole tehtud
