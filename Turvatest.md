@@ -1,4 +1,5 @@
 # Turvatest
+
 ## XSS Attacks
 Inserted Javascript code is not executing in our project.
 
@@ -13,6 +14,8 @@ Inserted Javascript code is not executing in our project.
 SQL Injections won't work, because we are using Spring JPA and Object-Relational Mapping - which means we don't have to write SQL statements ourselves, but define objects and create secure SQLs in the background of Spring.
 
 Here is some examples that Injections won't work.
+
+Siin on mõlemad näidet, et Injections
 
 ![](http://i65.tinypic.com/2nm0vba.png)
 
