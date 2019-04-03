@@ -15,7 +15,6 @@ SQL Injections won't work, because we are using Spring JPA and Object-Relational
 
 Here is some examples that Injections won't work.
 
-Siin on mõlemad näidet, et Injections
 
 ![](http://i65.tinypic.com/2nm0vba.png)
 
