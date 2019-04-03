@@ -18,6 +18,8 @@
 * Andmebaasist selle saamine ja frontendis kuvamine
 * Tehtud taimerid saab kustutada
 
+*Autoriseerimise ja registreerimise turvalisus.
+
 
 # Mis ei ole tehtud
 
