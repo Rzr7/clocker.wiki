@@ -43,9 +43,10 @@
 # Liikmete töö
 
 * Nikita Popov
-* *  HTML/CSS programmeerimine (funktsionaalsus)
-* *  Javascript programmeerimine
+* *  Front-end funktsionaalsus 
+* *  Back-end funktsionaalsus
 
 * Jelena Šibalova
 * *  Disaini tegemine
 * *  Unitestid ja turvatestid 
+* *  Dokumenteerimine
