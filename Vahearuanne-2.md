@@ -50,3 +50,4 @@
 * *  Disaini tegemine
 * *  Unitestid ja turvatestid 
 * *  Dokumenteerimine
+* *  Bugi otsimine
