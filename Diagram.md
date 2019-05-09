@@ -1,1 +1,1 @@
-![](http://rgho.st/private/6s8Mv8hnc/153107887dbd982a89e4910487d616c7/image.png)
+![](https://i.ibb.co/KbkcMH4/diagram.png)
