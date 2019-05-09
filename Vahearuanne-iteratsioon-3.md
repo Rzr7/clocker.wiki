@@ -16,12 +16,12 @@
 # Liikmete töö
 
 * Nikita Popov
-* *  BackEnd Statiistika funktsionaalsus
-* *  Andmebaasi struktuur
-* *  BackEnd Taimerite gruppeerimise funktsionaalsus
+*  BackEnd Statiistika funktsionaalsus
+*  Andmebaasi struktuur
+*  BackEnd Taimerite gruppeerimise funktsionaalsus
 
 
 * Jelena Sibalova
-* *  Statiistika Chartid
-* *  Diagramm
-* *  FrontEnd Taimerite gruppid
+* Statiistika Chartid
+*  Diagramm
+*  FrontEnd Taimerite gruppid
