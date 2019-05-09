@@ -1,4 +1,3 @@
-# Vahearuanne iteratsioon 3
 
 # Mis on tehtud.
 
